@@ -1,0 +1,5 @@
+slmgr.vbs -upk
+slmgr.vbs -ipk 激活码
+slmgr.vbs -skms zh.us.to
+slmgr.vbs -ato
+slmgr.vbs -dlv
