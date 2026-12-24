@@ -1,31 +1,37 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="index.css" />
+        <link rel="icon" type="image/x-icon" href="favicon.ico" />
+        <title>Github Pages</title>
+    </head>
 
-<head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="index.css">
-  <link rel="icon" type="image/x-icon" href="favicon.ico" />
-  <title>Github Pages</title>
-</head>
+    <body>
+        <h2>Kaenbyou Github Pages</h2>
+        <div class="year">© <span id="nowYear"></span> by RIN. All rights reserved.</div>
+        <div class="line"></div>
+        <div class="toolsTitle">Windows激活套餐</div>
+        <div>
+            <a
+                href="https://learn.microsoft.com/zh-cn/windows-server/get-started/kms-client-activation-keys"
+                target="_blank"
+                >Windows 产品密钥</a
+            >
+        </div>
+        <div><a href="Win10Activate.txt" target="_blank">Windows 激活</a></div>
+        <div>
+            <a href="windowsUpdateDelay.reg" target="_blank" download
+                >Windows10 延迟更新脚本</a
+            >
+        </div>
+    </body>
 
-<body>
-  <h2>Kaenbyou Github Pages</h2>
-  <div class="year">© <span id="nowYear"></span> by RIN. All rights reserved.</div>
-  <div class="line"></div>
-  <div class="toolsTitle">Tools</div>
-  <div><a href="https://learn.microsoft.com/zh-cn/windows-server/get-started/kms-client-activation-keys"
-      target="_blank">Win10 Key | Win10 激活码</a></div>
-  <div><a href="Win10Activate.txt" target="_blank">Win10 Activate | Win10 激活</a></div>
-  <div><a href="windowsUpdateDelay.reg" target="_blank" download>Win10 Update Delay | Win10 延迟更新</a></div>
-
-</body>
-
-<script>
-  // 年份时间
-  var date = new Date()
-  document.getElementById('nowYear').innerHTML = date.getFullYear()
-</script>
-
+    <script>
+        // 年份时间
+        var date = new Date();
+        document.getElementById("nowYear").innerHTML = date.getFullYear();
+    </script>
 </html>
