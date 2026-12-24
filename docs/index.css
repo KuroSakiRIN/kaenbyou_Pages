@@ -18,8 +18,10 @@ html {
   font-weight: bold;
   color: #323232;
 }
-a {
-  margin-bottom: 2px;
+.row {
+  margin-bottom: 4px;
+}
+.row a {
   font-size: 12px;
   text-decoration: none;
   color: #e23e57;
